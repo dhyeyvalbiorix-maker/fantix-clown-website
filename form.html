@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fantix Login</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #1b2350, #050916);
+      color: #fff;
+    }
+
+    .login-card {
+      width: 500px;
+      padding: 40px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #141b3f, #0a0f2a);
+      border: 2px solid rgba(88, 155, 255, 0.6);
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .login-card h1 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .login-card p {
+      text-align: center;
+      color: #cbd5f5;
+      margin-bottom: 30px;
+      font-size: 15px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: #c7d2fe;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.04);
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .form-group input::placeholder {
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    .form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #c7d2fe;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 14px 16px;       /* SAME padding both sides */
+  padding-right: 46px;      /* Extra space for icon */
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+}
+
+.password-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.password-icon {
+  position: absolute;
+  right: 16px;              /* Matches input padding */
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  opacity: 0.7;
+  font-size: 18px;
+}
+
+.password-icon:hover {
+  opacity: 1;
+}
+
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .remember input {
+      accent-color: #22d3ee;
+      width: 18px;
+      height: 18px;
+    }
+
+    .forgot {
+      color: #cbd5f5;
+      text-decoration: none;
+    }
+
+    .forgot:hover {
+      text-decoration: underline;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border-radius: 10px;
+      border: none;
+      background: linear-gradient(90deg, #22d3ee, #38bdf8);
+      color: #000;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .signup {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 14px;
+      color: #cbd5f5;
+    }
+
+    .signup a {
+      color: #22d3ee;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .signup a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 540px) {
+      .login-card {
+        width: 90%;
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-card">
+    <h1>Welcome to Fantix</h1>
+    <p>Please enter your email and password to continue</p>
+
+    <div class="form-group">
+      <label>Email Address</label>
+      <input type="email" placeholder="Enter registered email" />
+    </div>
+
+    <div class="form-group password-wrapper">
+  <label>Password</label>
+  <input type="password" placeholder="Enter password" />
+  <span class="password-icon">
+    👁️
+  </span>
+</div>
+
+
+    <div class="options">
+      <div class="remember">
+        <input type="checkbox" checked />
+        <label>Remember Me</label>
+      </div>
+      <a href="#" class="forgot">Forgot Password?</a>
+    </div>
+
+    <button class="btn">Sign In</button>
+
+    <div class="signup">
+      Don’t have an account? <a href="#">Sign Up</a>
+    </div>
+  </div>
+
+</body>
+</html>
